@@ -11,7 +11,7 @@ A web app that scores how well a resume matches a job description and returns ac
 
 ## Tech stack
 
-- **Frontend:** Streamlit
+- **Frontend:** Streamlit.
 - **Backend:** FastAPI (Python)
 - **NLP:** spaCy (`en_core_web_md`), Sentence Transformers (`all-MiniLM-L6-v2`)
 - **LLM:** Groq API (Llama 3)
