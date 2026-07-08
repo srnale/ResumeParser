@@ -1,0 +1,17 @@
+.DS_Store
+.git
+
+__pycache__/
+.env
+venv/
+
+
+# Datasets
+*.csv
+
+# Logs
+*.log
+
+# ML models
+*.safetensors
+*.pkl
